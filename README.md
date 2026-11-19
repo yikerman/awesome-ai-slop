@@ -30,5 +30,6 @@ Mindbogglingly stupid as fuck people who really should go fucking with finance a
 - [Cross-codal bridging information processing by L1 Chinese speakers: An ERP study](https://doi.org/10.1016/j.bandl.2026.105754): Read the Introduction section.
 - [Lean 4 Machine-Verified Proof of P = NP via the Pedigree Polytope Membership Problem](https://doi.org/10.48550/arXiv.2606.03194): True = True (See https://github.com/TiruArt/Pedigree-Polytopes-Lean4/issues/1)
 - [Meta-Harness: End-to-End Optimization of Model Harnesses](https://doi.org/10.48550/arXiv.2603.28052): Just say you vide-coded a Claude Code on specific problems.
+- [Modeling Earth-Scale Human-Like Societies with One Billion Agents](https://doi.org/10.48550/arXiv.2506.12078): Not even wrong.
 - [OpenClaw-RL: Train Any Agent Simply by Talking](https://doi.org/10.48550/arXiv.2603.10165): Make distillation great again.
 - [TradingAgents: Multi-Agents LLM Financial Trading Framework](https://doi.org/10.48550/arXiv.2412.20138): We can make money out of thin air if every one is using it!
